@@ -1,0 +1,45 @@
+Received: from mx-in.contoso.example (10.0.4.12) by mbx01.contoso.example with
+ SMTP; Thu, 10 Dec 2026 15:00:04 +0000
+Received: from out.northwindbank.example (out.northwindbank.example
+ [198.51.100.10]) by mx-in.contoso.example with ESMTPS id 3C9A0; Thu, 10 Dec
+ 2026 15:00:02 +0000
+Return-Path: <bounces@northwindbank.example>
+Authentication-Results: mx-in.contoso.example; spf=pass
+ smtp.mailfrom=northwindbank.example; dkim=pass
+ header.d=northwindbank.example; dmarc=pass header.from=northwindbank.example
+From: "Northwind Bank" <statements@northwindbank.example>
+To: jamie.rivera@contoso.example
+Subject: Your December statement is ready
+Date: Thu, 10 Dec 2026 15:00:00 +0000
+Message-ID: <stmt-20261210-99812@northwindbank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0950290109079067230=="
+
+--===============0950290109079067230==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hi Jamie,
+
+Your December statement is now available in online banking.
+
+View it at https://www.northwindbank.example/statements
+
+We will never ask for your full card number by email.
+
+Northwind Bank
+
+--===============0950290109079067230==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi Jamie,</p>
+<p>Your December statement is now available in online banking.</p>
+<p><a href=3D"https://www.northwindbank.example/statements">View your stateme=
+nt</a></p>
+<p>We will never ask for your full card number by email.</p>
+<p>Northwind Bank</p></body></html>
+
+--===============0950290109079067230==--

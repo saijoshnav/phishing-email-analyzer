@@ -1,0 +1,51 @@
+Received: from mx-in.contoso.example (10.0.4.12) by mbx01.contoso.example with
+ SMTP; Tue, 15 Dec 2026 13:40:05 +0000
+Received: from smtp.fabrikam-invoices.example (smtp.fabrikam-invoices.example
+ [198.51.100.23]) by mx-in.contoso.example with ESMTPS id 1A7D3; Tue, 15 Dec
+ 2026 13:40:03 +0000
+Authentication-Results: mx-in.contoso.example; spf=pass
+ smtp.mailfrom=fabrikam-invoices.example; dkim=pass
+ header.d=fabrikam-invoices.example; dmarc=pass
+ header.from=fabrikam-invoices.example
+From: "Accounts Payable" <billing@fabrikam-invoices.example>
+To: finance@contoso.example
+Subject: RE: Overdue invoice INV-4471 - payment required immediately
+Date: Tue, 15 Dec 2026 13:40:02 +0000
+Message-ID: <4471.1734270002@fabrikam-invoices.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8438210690155560883=="
+
+--===============8438210690155560883==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hello,
+
+Our records show invoice INV-4471 is now 30 days overdue. Please review the a=
+ttached invoice
+and arrange the wire transfer immediately to avoid late fees. Note our new ba=
+nk details.
+
+The archive is protected for your privacy. Password: 4471
+
+Regards,
+Accounts Payable
+
+--===============8438210690155560883==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_INV-4471.pdf.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PCEtLSBpbmVydCBzYW1wbGUgZmlsZSBmb3IgdGVzdGluZyAtLT48Zm9ybSBh
+Y3Rpb249JyMnPlNpZ24gaW4gdG8gdmlldyBpbnZvaWNlPC9mb3JtPjwvYm9keT48L2h0bWw+
+
+--===============8438210690155560883==
+Content-Type: application/zip
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-4471_documents.zip"
+MIME-Version: 1.0
+
+UEsDBCBpbmVydCBzYW1wbGUgYXJjaGl2ZSBieXRlcyBmb3IgdGVzdGluZyBvbmx5
+
+--===============8438210690155560883==--

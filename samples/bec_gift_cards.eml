@@ -1,0 +1,30 @@
+Received: from mx-in.contoso.example (10.0.4.12) by mbx01.contoso.example with
+ SMTP; Wed, 16 Dec 2026 09:05:14 +0000
+Received: from mail-sor.freemail.example (mail-sor.freemail.example
+ [192.0.2.77]) by mx-in.contoso.example with ESMTPS id 77B0E; Wed, 16 Dec 2026
+ 09:05:12 +0000
+Authentication-Results: mx-in.contoso.example; spf=pass
+ smtp.mailfrom=freemail.example; dkim=pass header.d=freemail.example;
+ dmarc=pass header.from=freemail.example
+From: "Dana Whitfield CEO" <dana.whitfield.ceo@freemail.example>
+Reply-To: dana.w.office@quickreply.example
+To: alex.morgan@contoso.example
+Subject: Quick favor
+Date: Wed, 16 Dec 2026 09:05:11 +0000
+Message-ID: <CAF8x91k2@mail.freemail.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Alex,
+
+Are you at your desk? I need you to handle something urgent for me today and =
+keep it confidential.
+I'm stuck in meetings. Please purchase 8 gift cards ($200 each) for a client =
+appreciation and
+send me the card numbers by email within the hour.
+
+I'll make sure you're reimbursed.
+
+Dana
+Sent from my phone
